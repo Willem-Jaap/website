@@ -1,14 +1,14 @@
 import { CM } from '~/desk/layout';
 
-/** Handwritten on the mat, between the About and Pixel Perfect corners */
+/** Handwritten large in the open middle of the mat, between the four corners */
 const Title = () => (
     <div
         className="absolute flex flex-col items-center justify-center text-center text-white"
-        style={{ left: 48 * CM, top: 8 * CM, width: 20 * CM, height: 24 * CM }}>
-        <h1 className="font-hand text-[180px] leading-none whitespace-nowrap -rotate-3 drop-shadow-[0_4px_0_rgba(0,0,0,0.12)]">
+        style={{ left: 36 * CM, top: 36 * CM, width: 40 * CM, height: 40 * CM }}>
+        <h1 className="font-hand text-[360px] leading-none whitespace-nowrap -rotate-3 drop-shadow-[0_8px_0_rgba(0,0,0,0.12)]">
             Willem-Jaap
         </h1>
-        <p className="mt-12 font-hand text-[80px] whitespace-nowrap text-white/75 rotate-1">
+        <p className="mt-16 font-hand text-[120px] whitespace-nowrap text-white/75 rotate-1">
             founder &amp; developer, NL
         </p>
     </div>
