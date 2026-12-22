@@ -51,8 +51,8 @@ importers:
         specifier: ^4.4.0
         version: 4.4.0
       eyes-next:
-        specifier: ^0.8.1
-        version: 0.8.1(next@16.5.1(@opentelemetry/api@1.8.0)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: ^0.9.0
+        version: 0.9.0(next@16.5.1(@opentelemetry/api@1.8.0)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       fuse.js:
         specifier: ^7.5.0
         version: 7.5.0
@@ -1917,19 +1917,19 @@ packages:
   extend@3.0.2:
     resolution: {integrity: sha512-fjquC59cD7CyW6urNXK0FBufkZcoiGG80wTuPujX590cB5Ttln20E2UB4S/WARVqhXffZl2LNgS+gQdPIIim/g==}
 
-  eyes-next@0.8.1:
-    resolution: {integrity: sha512-5oQPIX5fsfAmA6Vdon0weN/EHHLqX9vpsX+eqIRWC15xwF4/y8fXHnzykCWSgVUOfypvnKKRBj5R02hKazlDxw==}
+  eyes-next@0.9.0:
+    resolution: {integrity: sha512-eoj1JfqvCVCRlx6QAjfEPki4nCl7k0o3NPFvxY0RUwN0yAeHhSLcgPhRYBc1XEJ/ErYz22MLwJFSbUPlJyNd8w==}
     peerDependencies:
       next: '>=14'
       react: '>=18'
 
-  eyes-react@0.8.1:
-    resolution: {integrity: sha512-Z7xTxO18498dya4nCCkot9jUbQg5dH5OnZ+tl4e3KPZsF8cAoG8WeJ1cAY5N0I87+qv5ppQJ0dRAG5Vd0PFDXQ==}
+  eyes-react@0.9.0:
+    resolution: {integrity: sha512-6aMZxHtSnGLUZVRdCL+kyGX3Ww1YedL/U4iSyIdF/pLXYJjfciEmjkJpckI90U8lB4K/ifKAEGb3PwP0SqV3OA==}
     peerDependencies:
       react: '>=18'
 
-  eyes-types@0.8.1:
-    resolution: {integrity: sha512-l7Pf4SDYky+4tWS6m44450FrNRJDfRJInn3XGMxdhk5SA+ohza5OSUTSaNE6MVJYRwzI9AhuQzyN0W615u+CPw==}
+  eyes-types@0.9.0:
+    resolution: {integrity: sha512-p65HOaDhNMvb+6Z+TTu7AxyAJCfqj4hYC7WTbk/clSSKD1IpqH0sxhJqUoEQM6iwsXzJmvgsjyCXnwLL+KEc6w==}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -5114,18 +5114,18 @@ snapshots:
 
   extend@3.0.2: {}
 
-  eyes-next@0.8.1(next@16.5.1(@opentelemetry/api@1.8.0)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+  eyes-next@0.9.0(next@16.5.1(@opentelemetry/api@1.8.0)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
     dependencies:
-      eyes-react: 0.8.1(react@19.3.1)
+      eyes-react: 0.9.0(react@19.3.1)
       next: 16.5.1(@opentelemetry/api@1.8.0)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  eyes-react@0.8.1(react@19.3.1):
+  eyes-react@0.9.0(react@19.3.1):
     dependencies:
-      eyes-types: 0.8.1
+      eyes-types: 0.9.0
       react: 19.3.1
 
-  eyes-types@0.8.1: {}
+  eyes-types@0.9.0: {}
 
   fast-deep-equal@3.1.3: {}
 
